@@ -1,10 +1,20 @@
-import React from 'react';
-import { useLoaderData } from "react-router-dom";
+import React, { useEffect, useState } from 'react';
+import { useLoaderData, useNavigate } from "react-router-dom";
 import AllApp from '../AllApp/AllApp';
 
 const AllApps = () => {
 
     const data = useLoaderData();
+    const [search, setSearch] = useState("");
+    const navigate = useNavigate();
+
+    const filteredApps = data.filter(app=>app.title.toLowerCase().includes(search.toLowerCase()))
+
+    useEffect(()=>{
+        if(search && filteredApps.length === 0) {
+            navigate("/appNotFound")
+        }
+    }, [search, filteredApps, navigate]);
 
     return (
         <div className='max-w-[1600px] mx-auto lg:px-[80px] md:px-8 px-5 lg:mt-20 md:mt-15 mt-10'>
@@ -16,11 +26,43 @@ const AllApps = () => {
 
             </div>
 
-            <div className='grid lg:grid-cols-4 md:grid-cols-3 grid-cols-2 gap-5'>
-                {
-                    data.map((perApp) => <AllApp key={perApp.id} perApp={perApp}></AllApp>)
-                }
+            <div>
+                <div className='flex justify-between mb-4 items-center'>
+                    <h3 className='font-semibold text-2xl'>({filteredApps.length}) Apps Found</h3>
+
+                    <div>
+                        <label className="input">
+                            <svg className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                <g
+                                    strokeLinejoin="round"
+                                    strokeLinecap="round"
+                                    strokeWidth="2.5"
+                                    fill="none"
+                                    stroke="currentColor"
+                                >
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <path d="m21 21-4.3-4.3"></path>
+                                </g>
+                            </svg>
+                            <input 
+                            type="search"
+                            value={search}
+                            onChange={(e) => setSearch(e.target.value)} 
+                            placeholder="Search Apps" />
+                        </label>
+                    </div>
+                </div>
+
+                {filteredApps.length > 0 ?(
+                    <div className='grid lg:grid-cols-4 md:grid-cols-3 grid-cols-2 gap-5'>
+                    {
+                        filteredApps.map((perApp) => <AllApp key={perApp.id} perApp={perApp}></AllApp>)
+                    }
+                </div>) : (
+                    <p className='text-center text-[#627382] mt-10 text-xl'>No App Found</p>
+                )}
             </div>
+
         </div>
 
     );

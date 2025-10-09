@@ -10,13 +10,13 @@ const Banner = () => {
                 <h1 className='lg:text-7xl md:text-5xl text-3xl  lg:w-[550px] md:w-[400px] w-[250px] text-center font-bold'>We Build <span className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent font-black'>Productive</span>  Apps</h1>
                 <p className='text-center lg:text-xl md:text-lg text-sm text-[#627382] mt-4 mb-10 md:px-8 px-5'>At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. <br /> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
                 <div className='flex gap-5'>
-                    <button className="btn btn-ghost border-1 border-gray-300">
+                    <a href='https://play.google.com' className="btn btn-ghost border-1 border-gray-300">
                         <img className='w-6 h-6' src={gPlayImg} alt="" />
-                        Google Play</button>
+                        Google Play</a>
 
-                    <button className="btn btn-ghost border-1 border-gray-300">
+                    <a href='https://apps.apple.com' className="btn btn-ghost border-1 border-gray-300">
                         <img className='w-6 h-6' src={appStoreImg} alt="" />
-                        App Store</button>
+                        App Store</a>
                 </div>
             </div>
 

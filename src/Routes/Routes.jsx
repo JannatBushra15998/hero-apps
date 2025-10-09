@@ -6,6 +6,8 @@ import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../pages/Home/Home';
 import AllApps from '../pages/AllApps/AllApps';
 import AppDetails from '../pages/AppDetails/AppDetails';
+import InstalledApp from '../pages/InstalledApp/InstalledApp';
+import AppNotFound from '../pages/AppNotFound/AppNotFound';
 
 
 export const router = createBrowserRouter([
@@ -16,19 +18,32 @@ export const router = createBrowserRouter([
         children: [
             {
                 index: true,
-                loader: () => fetch('apps8.json'),
+                loader: () => fetch('/apps8.json'),
                 path: "/",
                 Component: Home
             },
             {
                 path: "/Apps",
-                loader: () => fetch('appsData.json'),
+                loader: () => fetch('/appsData.json'),
                 Component: AllApps
             },
             {
                 path:'/appDetails/:id',
-                 loader: () => fetch('appsData.json'),
+                 loader: () => fetch('/appsData.json'),
                 Component: AppDetails
+            },
+            {
+                path:'/installation',
+                 loader: () => fetch('/appsData.json'),
+                Component: InstalledApp
+            },
+            {
+                path: '/appNotFound',
+                Component: AppNotFound
+            },
+            { 
+                path: "*", 
+                Component: ErrorPage
             }
         ]
     }
