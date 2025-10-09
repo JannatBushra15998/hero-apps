@@ -1,9 +1,11 @@
 import React, { Component } from 'react';
 
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter } from "react-router-dom";
 import Root from '../pages/Root/Root';
 import ErrorPage from '../pages/ErrorPage/ErrorPage';
 import Home from '../pages/Home/Home';
+import AllApps from '../pages/AllApps/AllApps';
+import AppDetails from '../pages/AppDetails/AppDetails';
 
 
 export const router = createBrowserRouter([
@@ -14,10 +16,22 @@ export const router = createBrowserRouter([
         children: [
             {
                 index: true,
+                loader: () => fetch('apps8.json'),
                 path: "/",
                 Component: Home
+            },
+            {
+                path: "/Apps",
+                loader: () => fetch('appsData.json'),
+                Component: AllApps
+            },
+            {
+                path:'/appDetails/:id',
+                 loader: () => fetch('appsData.json'),
+                Component: AppDetails
             }
         ]
-    },
+    }
+
 ]);
 

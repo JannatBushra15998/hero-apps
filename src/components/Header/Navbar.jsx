@@ -1,12 +1,13 @@
 import React from 'react';
 import logoImg from '../../assets/logo.png'
 import gitHubImg from '../../assets/Vector.png'
+import { Link } from 'react-router';
 
 const Navbar = () => {
 
     const links = <>
-        <li className='mx-2'>Home</li>
-        <li className='mx-2'>Apps</li>
+        <Link to='/'><li className='mx-2'>Home</li></Link>
+        <Link to='/Apps'><li className='mx-2'>Apps</li></Link>
         <li className='mx-2'>Installation</li>
     </>
     return (

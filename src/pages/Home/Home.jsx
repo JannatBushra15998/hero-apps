@@ -1,9 +1,15 @@
 import React from 'react';
+import Banner from '../../components/Banner/banner';
+import Apps from '../Apps/Apps';
+import { useLoaderData } from 'react-router';
 
 const Home = () => {
+    const data = useLoaderData();
+    console.log(data)
     return (
-        <div className='lg:px-[80px] md:px-8 px-5'>
-            <h1>home</h1>
+        <div className=''>
+            <Banner></Banner>
+            <Apps data={data}></Apps>
         </div>
     );
 };

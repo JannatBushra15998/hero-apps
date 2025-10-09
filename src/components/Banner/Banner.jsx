@@ -26,7 +26,7 @@ const Banner = () => {
 
                 <div className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] flex flex-col justify-center items-center text-white lg:p-20 md:p-15 py-10 px-5'>
                     <h3 className='font-bold lg:text-5xl text-3xl text-center lg:mb-10 mb-7'>Trusted by Millions, Built for You</h3>
-                    <div className='flex justify-center gap-5 text-center'>
+                    <div className='flex justify-center lg:gap-35 md:gap-20 gap-5 text-center'>
                         <div className='flex flex-col justify-center items-center'>
                             <p className='lg:text-[16px] md:text-sm text-xs'>Total Downloads</p>
                             <h1 className='font-extrabold lg:text-[64px] text-4xl my-3'>29.6M</h1>

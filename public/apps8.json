@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Spotify_logo_without_text.svg/2048px-Spotify_logo_without_text.svg.png",
+    "title": "Spotify: Music and Podcasts",
+    "companyName": "Spotify AB",
+    "id": 1,
+    "description": "Stream millions of songs, discover new artists, and listen to podcasts anytime, anywhere.",
+    "size": 75,
+    "reviews": 31204500,
+    "ratingAvg": 4.4,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 540000 },
+      { "name": "2 star", "count": 320000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 3800000 },
+      { "name": "5 star", "count": 25000000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1200px-Instagram_icon.png",
+    "title": "Instagram",
+    "companyName": "Instagram",
+    "id": 2,
+    "description": "Share photos and videos, connect with friends, and explore your interests from around the world.",
+    "size": 60,
+    "reviews": 152340000,
+    "ratingAvg": 4.1,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 2200000 },
+      { "name": "2 star", "count": 1600000 },
+      { "name": "3 star", "count": 8900000 },
+      { "name": "4 star", "count": 20500000 },
+      { "name": "5 star", "count": 122000000 }
+    ]
+  },
+  {
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/26/d7/1b26d773-d3a9-1d2d-da5e-eac6b136ab4c/AppleWatch_Splash.png/300x0w.jpg",
+    "title": "Snapchat",
+    "companyName": "Snap Inc",
+    "id": 3,
+    "description": "Stay in touch with friends through instant photos, chats, and stories that disappear after viewing.",
+    "size": 45,
+    "reviews": 33890000,
+    "ratingAvg": 4.2,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 600000 },
+      { "name": "2 star", "count": 450000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 6700000 },
+      { "name": "5 star", "count": 23000000 }
+    ]
+  },
+  {
+    "image": "https://play-lh.googleusercontent.com/BmUViDVOKNJe0GYJe22hsr7juFndRVbvr1fGmHGXqHfJjNAXjd26bfuGRQpVrpJ6YbA",
+    "title": "TikTok",
+    "companyName": "TikTok Pte. Ltd.",
+    "id": 4,
+    "description": "Create and discover short videos, dance challenges, and viral trends on the world's most dynamic platform.",
+    "size": 90,
+    "reviews": 67500000,
+    "ratingAvg": 4.5,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 1200000 },
+      { "name": "2 star", "count": 800000 },
+      { "name": "3 star", "count": 4200000 },
+      { "name": "4 star", "count": 11000000 },
+      { "name": "5 star", "count": 50200000 }
+    ]
+  },
+  {
+    "image": "https://yt3.googleusercontent.com/CvgBA1ypUZNxOjiCX0l1V2FbAm7oSDPZE4YkMvkpT_4iLXQ3IXWVtBgWnznHxgtcUoj50TXqZA=s900-c-k-c0x00ffffff-no-rj",
+    "title": "Netflix",
+    "companyName": "Netflix, Inc.",
+    "id": 5,
+    "description": "Watch TV shows, movies, and exclusive Netflix originals anytime on your device.",
+    "size": 80,
+    "reviews": 13800000,
+    "ratingAvg": 4.3,
+    "downloads": "1B",
+    "ratings": [
+      { "name": "1 star", "count": 250000 },
+      { "name": "2 star", "count": 170000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2700000 },
+      { "name": "5 star", "count": 9800000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/YouTube_full-color_icon_%282017%29.svg/2560px-YouTube_full-color_icon_%282017%29.svg.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 6,
+    "description": "Watch, upload, and share videos from creators all around the world.",
+    "size": 110,
+    "reviews": 152000000,
+    "ratingAvg": 4.5,
+    "downloads": "10B",
+    "ratings": [
+      { "name": "1 star", "count": 3800000 },
+      { "name": "2 star", "count": 2500000 },
+      { "name": "3 star", "count": 12000000 },
+      { "name": "4 star", "count": 26000000 },
+      { "name": "5 star", "count": 110000000 }
+    ]
+  },
+  {
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/512px-WhatsApp.svg.png",
+    "title": "WhatsApp Messenger",
+    "companyName": "WhatsApp LLC",
+    "id": 7,
+    "description": "Fast, simple, and secure messaging app for text, calls, and media sharing.",
+    "size": 35,
+    "reviews": 180000000,
+    "ratingAvg": 4.6,
+    "downloads": "5B",
+    "ratings": [
+      { "name": "1 star", "count": 2200000 },
+      { "name": "2 star", "count": 1300000 },
+      { "name": "3 star", "count": 8000000 },
+      { "name": "4 star", "count": 26000000 },
+      { "name": "5 star", "count": 143000000 }
+    ]
+  },
+  {
+    "image": "https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxo4K81Ei7WzcnqEk8W.Mgwau0GKaVeM0pe08a.WzU_iFrSseG6B_korWnbE5AKJU2H3tivSIiyanPEqkm7q7NUo-&format=source",
+    "title": "Canva: Design, Photo & Video",
+    "companyName": "Canva",
+    "id": 8,
+    "description": "Create beautiful designs, social media posts, and videos using ready-made templates and tools.",
+    "size": 55,
+    "reviews": 12000000,
+    "ratingAvg": 4.8,
+    "downloads": "0.5B",
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 1200000 },
+      { "name": "5 star", "count": 10200000 }
+    ]
+  }
+]
