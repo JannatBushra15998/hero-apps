@@ -6,7 +6,7 @@
     "id": 1,
     "description": "Stream millions of songs, discover new artists, and listen to podcasts anytime, anywhere.",
     "size": 75,
-    "reviews": 31204500,
+    "reviews":"31.2M",
     "ratingAvg": 4.4,
     "downloads": "1B",
     "ratings": [
@@ -24,7 +24,7 @@
     "id": 2,
     "description": "Share photos and videos, connect with friends, and explore your interests from around the world.",
     "size": 60,
-    "reviews": 152340000,
+    "reviews": "152M",
     "ratingAvg": 4.1,
     "downloads": "5B",
     "ratings": [
@@ -42,7 +42,7 @@
     "id": 3,
     "description": "Stay in touch with friends through instant photos, chats, and stories that disappear after viewing.",
     "size": 45,
-    "reviews": 33890000,
+    "reviews": "33M",
     "ratingAvg": 4.2,
     "downloads": "1B",
     "ratings": [
@@ -60,7 +60,7 @@
     "id": 4,
     "description": "Create and discover short videos, dance challenges, and viral trends on the world's most dynamic platform.",
     "size": 90,
-    "reviews": 67500000,
+    "reviews": "67M",
     "ratingAvg": 4.5,
     "downloads": "5B",
     "ratings": [
@@ -78,7 +78,7 @@
     "id": 5,
     "description": "Watch TV shows, movies, and exclusive Netflix originals anytime on your device.",
     "size": 80,
-    "reviews": 13800000,
+    "reviews": "13M",
     "ratingAvg": 4.3,
     "downloads": "1B",
     "ratings": [
@@ -96,7 +96,7 @@
     "id": 6,
     "description": "Watch, upload, and share videos from creators all around the world.",
     "size": 110,
-    "reviews": 152000000,
+    "reviews": "152M",
     "ratingAvg": 4.5,
     "downloads": "10B",
     "ratings": [
@@ -114,7 +114,7 @@
     "id": 7,
     "description": "Fast, simple, and secure messaging app for text, calls, and media sharing.",
     "size": 35,
-    "reviews": 180000000,
+    "reviews": "180M",
     "ratingAvg": 4.6,
     "downloads": "5B",
     "ratings": [
@@ -132,7 +132,7 @@
     "id": 8,
     "description": "Create beautiful designs, social media posts, and videos using ready-made templates and tools.",
     "size": 55,
-    "reviews": 12000000,
+    "reviews": "12M",
     "ratingAvg": 4.8,
     "downloads": "0.5B",
     "ratings": [
@@ -152,7 +152,7 @@
     "id": 9,
     "description": "Connect with friends, share updates, photos, and join communities you care about.",
     "size": 80,
-    "reviews": 187000000,
+    "reviews": "187M",
     "ratingAvg": 4.2,
     "downloads": "5B",
     "ratings": [
@@ -170,7 +170,7 @@
     "id": 10,
     "description": "Download and update your favorite apps, games, movies, books, and more securely.",
     "size": 50,
-    "reviews": 98000000,
+    "reviews": "98M",
     "ratingAvg": 4.4,
     "downloads": "10B",
     "ratings": [
@@ -188,7 +188,7 @@
     "id": 11,
     "description": "Discover new ideas, recipes, and inspirations to try at home and beyond.",
     "size": 70,
-    "reviews": 9200000,
+    "reviews": "9.2M",
     "ratingAvg": 4.6,
     "downloads": "1B",
     "ratings": [
@@ -206,7 +206,7 @@
     "id": 12,
     "description": "Join real-time conversations and stay updated with global news and trending topics.",
     "size": 80,
-    "reviews": 48000000,
+    "reviews": "48M",
     "ratingAvg": 4.0,
     "downloads": "2B",
     "ratings": [
@@ -224,7 +224,7 @@
     "id": 13,
     "description": "Grow your professional network, apply for jobs, and stay updated with industry news.",
     "size": 90,
-    "reviews": 12600000,
+    "reviews": "12.6M",
     "ratingAvg": 4.3,
     "downloads": "1B",
     "ratings": [
@@ -242,7 +242,7 @@
     "id": 14,
     "description": "Navigate the world with accurate maps, live traffic, and real-time directions.",
     "size": 95,
-    "reviews": 168000000,
+    "reviews": "168M",
     "ratingAvg": 4.6,
     "downloads": "10B",
     "ratings": [
@@ -260,7 +260,7 @@
     "id": 15,
     "description": "Message and call your friends and family instantly with free and secure chats.",
     "size": 60,
-    "reviews": 98000000,
+    "reviews": "98M",
     "ratingAvg": 4.2,
     "downloads": "5B",
     "ratings": [
@@ -278,7 +278,7 @@
     "id": 16,
     "description": "Send and receive emails securely with the most trusted email service worldwide.",
     "size": 100,
-    "reviews": 320000000,
+    "reviews": "320M",
     "ratingAvg": 4.5,
     "downloads": "10B",
     "ratings": [
@@ -296,7 +296,7 @@
     "id": 17,
     "description": "Host meetings, video calls, and webinars seamlessly from anywhere in the world.",
     "size": 85,
-    "reviews": 12400000,
+    "reviews": "12M",
     "ratingAvg": 4.3,
     "downloads": "1B",
     "ratings": [
@@ -314,7 +314,7 @@
     "id": 18,
     "description": "Stream movies, shows, and exclusive content from Disney, Marvel, Pixar, and more.",
     "size": 75,
-    "reviews": 9000000,
+    "reviews": "9M",
     "ratingAvg": 4.5,
     "downloads": "1B",
     "ratings": [
@@ -332,7 +332,7 @@
     "id": 19,
     "description": "Fast and secure messaging app with cloud storage and private chat options.",
     "size": 45,
-    "reviews": 8900000,
+    "reviews": "8.9M",
     "ratingAvg": 4.7,
     "downloads": "1B",
     "ratings": [
@@ -350,7 +350,7 @@
     "id": 20,
     "description": "Shop millions of products, track orders, and enjoy exclusive deals on the Amazon app.",
     "size": 95,
-    "reviews": 18500000,
+    "reviews": "18.5M",
     "ratingAvg": 4.4,
     "downloads": "1B",
     "ratings": [
