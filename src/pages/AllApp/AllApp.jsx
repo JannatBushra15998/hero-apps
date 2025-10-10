@@ -13,7 +13,7 @@ const AllApp = ({perApp}) => {
         <Link to={`/appDetails/${id}`}>
              <div className="card w-full rounded-sm bg-base-100  shadow-md ">
                             <figure>
-                                <img className=' px-2 pt-4 rounded-lg w-full md:h-[330px] h-[150px]'
+                                <img className=' px-2 pt-4 rounded-lg w-full lg:h-[330px] md:h-[220px] h-[150px]'
                                     src={image}
                                     alt="Shoes" />
                             </figure>

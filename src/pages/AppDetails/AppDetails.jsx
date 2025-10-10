@@ -47,15 +47,15 @@ const AppDetails = () => {
 
         <div className='max-w-[1600px] mx-auto lg:px-[80px] md:px-8 px-5 lg:mt-20 md:mt-15 mt-10'>
 
-            <div className=' flex md:flex-row flex-col justify-between items-center gap-5'>
+            <div className=' flex md:flex-row flex-col justify-between lg:items-center md:items-center items-start gap-5'>
 
                 <div className=''>
                     <img
-                        className=' px-4 pt-4 rounded-lg lg:w-[330px] w-[150px] h-[150px] lg:h-[320px]'
+                        className=' px-4 pt-4 rounded-lg lg:w-[330px] md:w-[250px] md:h-[230px] w-[150px] h-[150px] lg:h-[320px]'
                         src={image} alt="" />
                 </div>
 
-                <div className='flex-1'>
+                <div className='lg:flex-1'>
                     <div>
                         <h1 className='font-bold lg:text-[32px] md:text-2xl text-xl text-[#001931] mb-2'>{title}</h1>
 
@@ -64,7 +64,7 @@ const AppDetails = () => {
 
                     <div className='border-t-1 border-[#001931] opacity-20 lg:my-8 my-4'></div>
 
-                    <div className='grid lg:grid-cols-6 md:grid-cols-5 grid-cols-1 lg:gap-0 gap-5'>
+                    <div className='grid lg:grid-cols-5 md:grid-cols-3 grid-cols-1 lg:gap-0 gap-5'>
                         <div>
                             <div className='lg:text-3xl text-2xl text-[#2DAB70]' ><FiDownload />
                             </div>
@@ -74,12 +74,12 @@ const AppDetails = () => {
                         <div>
                             <div className='lg:text-3xl text-2xl text-[#FF8811]'><FaStar /></div>
                             <p className='opacity-80 mt-2 text-[#001931]'>Average Ratings</p>
-                            <h1 className='font-extrabold text-[40px] text-[#001931]'>{ratingAvg}</h1>
+                            <h1 className='font-extrabold lg:text-[40px] md:text-4xl text-3xl text-[#001931]'>{ratingAvg}</h1>
                         </div>
                         <div>
                             <div className='lg:text-3xl  text-2xl text-[#632EE3]'><MdRateReview /></div>
                             <p className='opacity-80 mt-2 text-[#001931]'>Total Reviews</p>
-                            <h1 className='font-extrabold text-[40px] text-[#001931]'>{reviews}</h1>
+                            <h1 className='font-extrabold lg:text-[40px] md:text-4xl text-3xl text-[#001931]'>{reviews}</h1>
                         </div>
                     </div>
 
