@@ -5,7 +5,7 @@ import { FaStar } from "react-icons/fa6";
 import { MdRateReview } from "react-icons/md";
 import { toast, ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
-import RatingsChart from '../RatingsChart/Ratingschart';
+import RatingsChart from '../RatingsChart/RatingsChart';
 
 
 

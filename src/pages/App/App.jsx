@@ -1,13 +1,14 @@
 import React from 'react';
 import { IoStar } from "react-icons/io5";
 import { FiDownload } from "react-icons/fi";
+import { Link } from 'react-router';
 
 const App = ({ singleApp }) => {
 
-    const{title, downloads, ratingAvg, image}=singleApp
+    const{title, downloads, ratingAvg, image, id}=singleApp
 
     return (
-        <div>
+        <Link to={`/appDetails/${id}`}>
             <div className="card w-full rounded-sm bg-base-100  shadow-md ">
                 <figure>
                     <img className=' px-4 pt-4 rounded-lg w-full md:h-[330px] h-[150px]'
@@ -24,7 +25,8 @@ const App = ({ singleApp }) => {
                     </div>
                 </div>
             </div>
-        </div>
+        </Link>
+        
     );
 };
 

@@ -23,6 +23,11 @@ export const router = createBrowserRouter([
                 Component: Home
             },
             {
+                path:'/appDetails/:id',
+                 loader: () => fetch('/apps8.json'),
+                Component: AppDetails
+            },
+            {
                 path: "/Apps",
                 loader: () => fetch('/appsData.json'),
                 Component: AllApps
