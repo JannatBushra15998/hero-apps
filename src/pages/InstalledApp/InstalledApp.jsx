@@ -39,7 +39,7 @@ const InstalledApp = () => {
 
         const uninstalledApp = apps.find((app) => app.id === id);
         toast.info(`${uninstalledApp.title} has been uninstalled.`, {
-            position: "bottom-right",
+            position: "top-right",
             autoClose: 3000,
             hideProgressBar: false,
             closeOnClick: true,
@@ -79,7 +79,7 @@ const InstalledApp = () => {
 
             <div className="space-y-4">
                 {apps.length === 0 ? (
-                    <p className="text-center text-gray-500 mt-10">
+                    <p className="text-center text-xl text-gray-500 mt-10">
                         No Installed Apps Found
                     </p>
                 ) : (

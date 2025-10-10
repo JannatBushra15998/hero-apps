@@ -1,7 +1,7 @@
 import React from 'react';
 import { FiDownload } from "react-icons/fi";
 import { IoStar } from "react-icons/io5";
-import { Link } from 'react-router';
+import { Link } from 'react-router-dom';
 
 
 const AllApp = ({perApp}) => {

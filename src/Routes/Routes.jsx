@@ -1,5 +1,4 @@
-import React, { Component } from 'react';
-
+import React from 'react';
 import { createBrowserRouter } from "react-router-dom";
 import Root from '../pages/Root/Root';
 import ErrorPage from '../pages/ErrorPage/ErrorPage';
@@ -10,48 +9,62 @@ import InstalledApp from '../pages/InstalledApp/InstalledApp';
 import AppNotFound from '../pages/AppNotFound/AppNotFound';
 
 
+const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
 export const router = createBrowserRouter([
     {
         path: "/",
         Component: Root,
-        errorElement: <ErrorPage></ErrorPage>,
+        errorElement: <ErrorPage />,
         children: [
             {
                 index: true,
-                loader: () => fetch('/apps8.json'),
                 path: "/",
+                loader: async () => {
+                    await delay(500); // simulate loading
+                    const res = await fetch('/apps8.json');
+                    return res.json();
+                },
                 Component: Home
             },
             {
-                path:'/appDetails/:id',
-                 loader: () => fetch('/apps8.json'),
+                path: '/appDetails/:id',
+                loader: async ({ params }) => {
+                    await delay(500);
+                    const res = await fetch('/apps8.json');
+                    const apps = await res.json();
+                    const app = apps.find(a => a.id === parseInt(params.id));
+                    return app;
+                },
                 Component: AppDetails
             },
             {
                 path: "/Apps",
-                loader: () => fetch('/appsData.json'),
+                loader: async () => {
+                    await delay(500);
+                    const res = await fetch('/appsData.json');
+                    return res.json();
+                },
                 Component: AllApps
             },
             {
-                path:'/appDetails/:id',
-                 loader: () => fetch('/appsData.json'),
-                Component: AppDetails
-            },
-            {
-                path:'/installation',
-                 loader: () => fetch('/appsData.json'),
+                path: '/installation',
+                loader: async () => {
+                    await delay(500);
+                    const res = await fetch('/appsData.json');
+                    return res.json();
+                },
                 Component: InstalledApp
             },
             {
                 path: '/appNotFound',
                 Component: AppNotFound
             },
-            { 
-                path: "*", 
+            {
+                path: "*",
                 Component: ErrorPage
             }
         ]
     }
-
 ]);
 

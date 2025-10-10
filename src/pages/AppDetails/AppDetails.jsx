@@ -12,8 +12,7 @@ import RatingsChart from '../RatingsChart/RatingsChart';
 const AppDetails = () => {
     const { id } = useParams();
     const appId = parseInt(id)
-    const data = useLoaderData();
-    const singleApp = data.find(app => app.id === appId)
+    const singleApp = useLoaderData();
 
     const { image, title, companyName, ratingAvg, reviews, size, downloads, ratings, description } = singleApp;
 
