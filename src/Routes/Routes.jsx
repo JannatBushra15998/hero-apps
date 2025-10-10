@@ -31,7 +31,7 @@ export const router = createBrowserRouter([
                 path: '/appDetails/:id',
                 loader: async ({ params }) => {
                     await delay(500);
-                    const res = await fetch('/apps8.json');
+                    const res = await fetch('/appsData.json');
                     const apps = await res.json();
                     const app = apps.find(a => a.id === parseInt(params.id));
                     return app;
