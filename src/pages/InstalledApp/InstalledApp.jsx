@@ -55,8 +55,8 @@ const InstalledApp = () => {
             <ToastContainer/>
             <div className='text-center '>
 
-                <h1 className='text-[#001931] font-bold text-5xl'>Your Installed Apps</h1>
-                <p className='text-[#627382] text-xl mt-5 mb-10'>Explore All Trending Apps on the Market developed by us</p>
+                <h1 className='text-[#001931] font-bold text-4xl lg:text-5xl'>Your Installed Apps</h1>
+                <p className='text-[#627382] lg:text-xl text-lg mt-5 mb-10'>Explore All Trending Apps on the Market developed by us</p>
 
             </div>
 
@@ -88,7 +88,7 @@ const InstalledApp = () => {
                             key={app.id}
                             className="card bg-base-100 w-full shadow-sm border border-gray-200 hover:shadow-md transition-shadow"
                         >
-                            <div className="flex justify-between py-6 px-5 items-center">
+                            <div className="flex justify-between lg:p-5 py-4 px-3 items-center">
                                 
                                 <div className="flex lg:gap-5 gap-2 items-center">
                                     <figure>
@@ -99,11 +99,16 @@ const InstalledApp = () => {
                                         />
                                     </figure>
 
-                                    <div className="flex flex-col">
+                                    <div className="flex flex-col ">
+
                                         <h2 className="card-title text-[#001931] lg:text-lg text-sm ">{app.title}</h2>
-                                        <div className="flex gap-6 text-sm text-[#627382] mt-2">
+
+                                        <div className="flex lg:gap-6 md:gap-5 gap-4 text-sm text-[#627382] mt-2">
+
                                             <p className='flex justify-center items-center gap-1 text-[#2DAB70]'><FiDownload/> {app.downloads}</p>
+
                                             <p className='flex justify-center items-center gap-1 text-[#FF8811]'><IoStar/> {app.ratingAvg}</p>
+
                                             <p>{app.size} MB</p>
                                         </div>
                                     </div>
@@ -113,7 +118,7 @@ const InstalledApp = () => {
                                 <div className="card-actions">
                                     <button
                                         onClick={() => handleUninstall(app.id)}
-                                        className="btn bg-[#00D390] hover:bg-[#00B87A] text-white px-5 py-2 rounded-md font-semibold"
+                                        className="btn lg:btn-md btn-sm  bg-[#00D390] hover:bg-[#00B87A] text-white lg:px-4 px-3 py-2 rounded-md font-semibold"
                                     >
                                         Uninstall
                                     </button>

@@ -51,33 +51,33 @@ const AppDetails = () => {
 
                 <div className=''>
                     <img
-                        className=' px-4 pt-4 rounded-lg w-[330px] h-[330px]'
+                        className=' px-4 pt-4 rounded-lg lg:w-[330px] w-[150px] h-[150px] lg:h-[320px]'
                         src={image} alt="" />
                 </div>
 
                 <div className='flex-1'>
                     <div>
-                        <h1 className='font-bold text-[32px] text-[#001931] mb-2'>{title}</h1>
+                        <h1 className='font-bold lg:text-[32px] md:text-2xl text-xl text-[#001931] mb-2'>{title}</h1>
 
-                        <p className='text-[#627382] text-[20px]'>Developed by <span className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent font-semibold'>{companyName}</span></p>
+                        <p className='text-[#627382] lg:text-[20px] text-sm'>Developed by <span className='bg-gradient-to-r from-[#632EE3] to-[#9F62F2] bg-clip-text text-transparent font-semibold'>{companyName}</span></p>
                     </div>
 
-                    <div className='border-t-1 border-[#001931] opacity-20 my-8'></div>
+                    <div className='border-t-1 border-[#001931] opacity-20 lg:my-8 my-4'></div>
 
-                    <div className='grid lg:grid-cols-6 md:grid-cols-5 grid-cols-1 lg:gap-4'>
+                    <div className='grid lg:grid-cols-6 md:grid-cols-5 grid-cols-1 lg:gap-0 gap-5'>
                         <div>
-                            <div className='text-3xl text-[#2DAB70]' ><FiDownload />
+                            <div className='lg:text-3xl text-2xl text-[#2DAB70]' ><FiDownload />
                             </div>
                             <p className='opacity-80 mt-2 text-[#001931]'>Downloads</p>
-                            <h1 className='font-extrabold text-[40px] text-[#001931]'>{downloads}</h1>
+                            <h1 className='font-extrabold lg:text-[40px] md:text-4xl text-3xl text-[#001931]'>{downloads}</h1>
                         </div>
                         <div>
-                            <div className='text-3xl text-[#FF8811]'><FaStar /></div>
+                            <div className='lg:text-3xl text-2xl text-[#FF8811]'><FaStar /></div>
                             <p className='opacity-80 mt-2 text-[#001931]'>Average Ratings</p>
                             <h1 className='font-extrabold text-[40px] text-[#001931]'>{ratingAvg}</h1>
                         </div>
                         <div>
-                            <div className='text-3xl text-[#632EE3]'><MdRateReview /></div>
+                            <div className='lg:text-3xl  text-2xl text-[#632EE3]'><MdRateReview /></div>
                             <p className='opacity-80 mt-2 text-[#001931]'>Total Reviews</p>
                             <h1 className='font-extrabold text-[40px] text-[#001931]'>{reviews}</h1>
                         </div>
@@ -85,12 +85,12 @@ const AppDetails = () => {
 
                     <button
                         onClick={handleInstall}
-                        className='btn btn-xl rounded-sm font-semibold text-[20px] text-white bg-[#00D390] mt-4'>{isInstalled ? 'Installed' : `Install Now (${size} MB)`}</button>
+                        className='btn lg:btn-xl btn-lg rounded-sm font-semibold text-[20px] text-white bg-[#00D390] mt-4'>{isInstalled ? 'Installed' : `Install Now (${size} MB)`}</button>
                 </div>
                 <ToastContainer />
             </div>
 
-            <div className='border-t-1 border-[#001931] opacity-20 my-10'></div>
+            <div className='border-t-1 border-[#001931] opacity-20 lg:my-8 my-4'></div>
 
             <RatingsChart ratings={ratings}></RatingsChart>
 
@@ -98,7 +98,7 @@ const AppDetails = () => {
 
             <div>
                 <h3 className='font-semibold text-2xl text-[#001931] mb-4'>Description</h3>
-                <p className='text-[20px] text-[#627382]'>{description}</p>
+                <p className='lg:text-xl md:text-lg text-sm text-[#627382]'>{description}</p>
             </div>
         </div>
 

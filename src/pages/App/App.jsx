@@ -11,11 +11,11 @@ const App = ({ singleApp }) => {
         <Link to={`/appDetails/${id}`}>
             <div className="card w-full rounded-sm bg-base-100  shadow-md ">
                 <figure>
-                    <img className=' px-4 pt-4 rounded-lg w-full md:h-[330px] h-[150px]'
+                    <img className=' px-2 pt-4 rounded-lg w-full md:h-[330px] h-[150px]'
                         src={image}
                         alt="Shoes" />
                 </figure>
-                <div className="card-body !py-2 px-4">
+                <div className="card-body !py-2 px-2">
                     <h2 className="card-title lg:text-xl md:text-lg text-sm my-1 whitespace-nowrap overflow-hidden ">
                         {title}</h2>
             

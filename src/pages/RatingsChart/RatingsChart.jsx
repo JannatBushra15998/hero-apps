@@ -9,7 +9,7 @@ const RatingsChart = ({ratings}) => {
 
 
     return (
-        <div className='w-full h-100 mt-10'>
+        <div className='w-full lg:h-100 md:h-90 h-70 mt-10'>
             <h3 className='font-semibold text-2xl text-[#001931]'>Ratings</h3>
             <ResponsiveContainer width="100%" height="100%">
                 <BarChart 

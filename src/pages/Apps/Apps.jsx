@@ -11,12 +11,12 @@ const Apps = ({ data }) => {
 
             <div className='text-center '>
 
-                <h1 className='text-[#001931] font-bold text-5xl'>Trending Apps</h1>
-                <p className='text-[#627382] text-xl mt-5 mb-10'>Explore All Trending Apps on the Market developed by us</p>
+                <h1 className='text-[#001931] font-bold text-4xl lg:text-5xl'>Trending Apps</h1>
+                <p className='text-[#627382] text-lg lg:text-xl mt-5 mb-10'>Explore All Trending Apps on the Market developed by us</p>
 
             </div>
 
-            <div className='grid lg:grid-cols-4 grid-cols-2 gap-5'>
+            <div className='grid lg:grid-cols-4 grid-cols-2 lg:gap-5 gap-2'>
                 {
                     data.map((singleApp) => <App key={singleApp.id} singleApp={singleApp}></App>)
                 }
