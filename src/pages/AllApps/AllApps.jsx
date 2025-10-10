@@ -38,7 +38,7 @@ const AllApps = () => {
 
             <div>
                 <div className='flex justify-between mb-4 items-center'>
-                    <h3 className='font-semibold text-2xl'>({filteredApps.length}) Apps Found</h3>
+                    <h3 className='font-semibold lg:text-2xl md:text-xl text-sm'>({filteredApps.length}) Apps Found</h3>
 
                     <div>
                         <label className="input">

@@ -16,7 +16,7 @@ const App = ({ singleApp }) => {
                         alt="Shoes" />
                 </figure>
                 <div className="card-body !py-2 px-4">
-                    <h2 className="card-title text-xl my-1">
+                    <h2 className="card-title lg:text-xl md:text-lg text-sm my-1 whitespace-nowrap overflow-hidden ">
                         {title}</h2>
             
                     <div className="card-actions justify-between font-medium">

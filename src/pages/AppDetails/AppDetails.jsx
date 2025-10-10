@@ -64,7 +64,7 @@ const AppDetails = () => {
 
                     <div className='border-t-1 border-[#001931] opacity-20 my-8'></div>
 
-                    <div className='grid lg:grid-cols-6 md:grid-cols-5 grid-cols-3'>
+                    <div className='grid lg:grid-cols-6 md:grid-cols-5 grid-cols-1 lg:gap-4'>
                         <div>
                             <div className='text-3xl text-[#2DAB70]' ><FiDownload />
                             </div>
@@ -85,7 +85,7 @@ const AppDetails = () => {
 
                     <button
                         onClick={handleInstall}
-                        className='btn btn-xl rounded-sm font-semibold text-[20px] text-white bg-[#00D390] mt-2'>{isInstalled ? 'Installed' : `Install Now (${size} MB)`}</button>
+                        className='btn btn-xl rounded-sm font-semibold text-[20px] text-white bg-[#00D390] mt-4'>{isInstalled ? 'Installed' : `Install Now (${size} MB)`}</button>
                 </div>
                 <ToastContainer />
             </div>

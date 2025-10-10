@@ -62,7 +62,7 @@ const InstalledApp = () => {
 
             <div className='flex justify-between mb-4 items-center'>
 
-                <h3 className='font-semibold text-2xl'>{apps.length} Apps Found</h3>
+                <h3 className='font-semibold lg:text-2xl md:text-xl text-sm'>{apps.length} Apps Found</h3>
 
                 {/* <label className="font-medium text-gray-700">Sort by:</label> */}
                 <select
@@ -90,20 +90,20 @@ const InstalledApp = () => {
                         >
                             <div className="flex justify-between py-6 px-5 items-center">
                                 
-                                <div className="flex gap-5 items-center">
+                                <div className="flex lg:gap-5 gap-2 items-center">
                                     <figure>
                                         <img
                                             src={app.image}
                                             alt={app.title}
-                                            className="w-[80px] h-[80px] rounded-xl object-cover"
+                                            className="lg:w-[80px] md:w-[60px] w-fit h-[30px] md:h-[60px] lg:h-[80px] rounded-xl object-cover"
                                         />
                                     </figure>
 
                                     <div className="flex flex-col">
-                                        <h2 className="card-title text-[#001931]">{app.title}</h2>
+                                        <h2 className="card-title text-[#001931] lg:text-lg text-sm ">{app.title}</h2>
                                         <div className="flex gap-6 text-sm text-[#627382] mt-2">
-                                            <p className='flex justify-center items-center gap-1'><FiDownload/> {app.downloads}</p>
-                                            <p className='flex justify-center items-center gap-1'><IoStar/> {app.ratingAvg}</p>
+                                            <p className='flex justify-center items-center gap-1 text-[#2DAB70]'><FiDownload/> {app.downloads}</p>
+                                            <p className='flex justify-center items-center gap-1 text-[#FF8811]'><IoStar/> {app.ratingAvg}</p>
                                             <p>{app.size} MB</p>
                                         </div>
                                     </div>

@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
   return (
-    <div className='w-full mx-auto bg-[#001931]  lg:mt-20 md:mt-15 sm:mt-10'>
+    <div className='w-full mx-auto bg-[#001931]  lg:mt-20 md:mt-15 mt-10'>
       <div className='lg:px-[80px] md:px-8 px-5'>
         <footer className=" text-white py-15   ">
           <div className='footer sm:footer-horizontal lg:flex grid-cols-2 justify-between'>
